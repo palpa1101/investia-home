@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Datenschutz – inVestia Home</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="favicon-32.png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="icon-180.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --dark:   #1a1814;
+      --gold:   #B08D57;
+      --gold-light: #C9A96E;
+      --cream:  #F8F5F0;
+      --grey:   #6B6560;
+      --light:  #EFEFED;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--dark);
+      background: #fff;
+      line-height: 1.6;
+    }
+
+    /* ── NAV ─────────────────────────────────────────────── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 5%;
+      height: 72px;
+      background: rgba(26,24,20,.96);
+      backdrop-filter: blur(12px);
+    }
+    .nav-logo img { height: 34px; }
+    .nav-links { display: flex; gap: 2.5rem; list-style: none; }
+    .nav-links a {
+      color: #c8c1b8;
+      text-decoration: none;
+      font-size: .85rem;
+      font-weight: 500;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      transition: color .2s;
+    }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-cta {
+      background: var(--gold);
+      color: #fff !important;
+      padding: .45rem 1.2rem;
+      border-radius: 2px;
+    }
+    .nav-cta:hover { background: var(--gold-light); color: #fff !important; }
+
+    /* ── LEGAL CONTENT ───────────────────────────────────── */
+    .legal {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 140px 5% 90px;
+    }
+    .legal .label {
+      display: block;
+      font-size: .72rem;
+      font-weight: 600;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1rem;
+    }
+    .legal h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.2rem, 4vw, 3rem);
+      font-weight: 500;
+      line-height: 1.15;
+      margin-bottom: 2.5rem;
+    }
+    .legal h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin: 2.5rem 0 .8rem;
+    }
+    .legal h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      margin: 1.4rem 0 .4rem;
+    }
+    .legal p { margin-bottom: 1rem; color: #35322d; font-weight: 300; }
+    .legal ul { margin: 0 0 1rem 1.2rem; color: #35322d; font-weight: 300; }
+    .legal li { margin-bottom: .35rem; }
+    .legal address { font-style: normal; line-height: 1.8; }
+    .legal a { color: var(--gold); text-decoration: none; }
+    .legal a:hover { text-decoration: underline; }
+    .legal .muted { color: var(--grey); font-size: .9rem; }
+    .legal hr {
+      border: none;
+      border-top: 1px solid var(--light);
+      margin: 2.5rem 0;
+    }
+    .legal .placeholder {
+      background: var(--cream);
+      border-left: 3px solid var(--gold);
+      padding: 1rem 1.25rem;
+      border-radius: 2px;
+      font-size: .92rem;
+      color: var(--grey);
+      margin-bottom: 1rem;
+    }
+    .legal .todo { color: var(--gold); font-weight: 600; }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 3rem;
+      font-size: .85rem;
+      font-weight: 500;
+      letter-spacing: .04em;
+      color: var(--gold);
+      text-decoration: none;
+    }
+    .back-link:hover { text-decoration: underline; }
+
+    /* ── FOOTER ──────────────────────────────────────────── */
+    footer {
+      background: var(--dark);
+      color: #9d9490;
+      padding: 3rem 5%;
+    }
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+    footer img { height: 28px; opacity: .9; }
+    .footer-links { display: flex; gap: 2rem; list-style: none; flex-wrap: wrap; }
+    .footer-links a { color: #9d9490; text-decoration: none; font-size: .8rem; transition: color .2s; }
+    .footer-links a:hover { color: var(--gold); }
+    .footer-copy { font-size: .8rem; }
+
+    @media (max-width: 600px) {
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a class="nav-logo" href="index.html#top"><img src="images/logo-for-dark-bg-hires.png" alt="inVestia Home" /></a>
+  <ul class="nav-links">
+    <li><a href="index.html#leistungen">Leistungen</a></li>
+    <li><a href="index.html#ueber-uns">Über uns</a></li>
+    <li><a href="index.html#team">Team</a></li>
+    <li><a href="index.html#prozess">Ablauf</a></li>
+    <li><a href="index.html#kontakt" class="nav-cta">Beratung anfragen</a></li>
+  </ul>
+</nav>
+
+<main class="legal">
+  <span class="label">Rechtliches</span>
+  <h1>Datenschutzerklärung</h1>
+
+  <p>
+    Wir freuen uns über Ihr Interesse an inVestia Home. Der Schutz Ihrer personenbezogenen
+    Daten ist uns wichtig. Nachfolgend informieren wir Sie darüber, welche Daten wir beim Besuch
+    dieser Website und bei einer Kontaktaufnahme verarbeiten.
+  </p>
+
+  <h2>1. Verantwortlicher</h2>
+  <address>
+    <strong>inVestia Home GbR</strong><br />
+    Mohrenstraße 3, 90762 Fürth, Deutschland<br />
+    vertreten durch die Gesellschafter Georgy Savushkin, Daniel Gromotka und Ioannis Palpanes<br />
+    Telefon: <a href="tel:+49911740890">+49 (0) 911 740 890</a><br />
+    E-Mail: <a href="mailto:info@investia-home.de">info@investia-home.de</a>
+  </address>
+
+  <h2>2. Hosting</h2>
+  <p>
+    Diese Website wird über <strong>GitHub Pages</strong> bereitgestellt, einen Dienst der
+    GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA (ein Unternehmen der
+    Microsoft Corporation). Beim Aufruf der Seiten werden technisch notwendige Zugriffsdaten
+    (siehe Ziffer 3) durch den Hosting-Anbieter verarbeitet. Rechtsgrundlage ist unser
+    berechtigtes Interesse an einer sicheren und effizienten Bereitstellung der Website
+    (Art. 6 Abs. 1 lit. f DSGVO).
+  </p>
+  <p>
+    Dabei können personenbezogene Daten – insbesondere Ihre IP-Adresse – in die <strong>USA</strong>
+    übermittelt werden. Der Anbieter ist unter dem <strong>EU-US Data Privacy Framework</strong>
+    zertifiziert; ergänzend werden EU-Standardvertragsklauseln herangezogen. Weitere Informationen
+    finden Sie in der Datenschutzerklärung von GitHub:
+    <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">docs.github.com</a>.
+  </p>
+
+  <h2>3. Zugriffsdaten / Server-Logfiles</h2>
+  <p>
+    Beim Besuch der Website werden automatisch Informationen verarbeitet, die Ihr Browser
+    übermittelt, insbesondere:
+  </p>
+  <ul>
+    <li>IP-Adresse des anfragenden Geräts</li>
+    <li>Datum und Uhrzeit des Zugriffs</li>
+    <li>aufgerufene Seite/Datei sowie übertragene Datenmenge</li>
+    <li>verwendeter Browser und Betriebssystem</li>
+    <li>zuvor besuchte Seite (Referrer), sofern übermittelt</li>
+  </ul>
+  <p>
+    Die Verarbeitung erfolgt zur Gewährleistung eines störungsfreien Betriebs und der Sicherheit
+    (Art. 6 Abs. 1 lit. f DSGVO). Die Logdaten werden nur so lange gespeichert, wie es hierfür
+    erforderlich ist.
+  </p>
+
+  <h2>4. SSL-/TLS-Verschlüsselung</h2>
+  <p>
+    Diese Website nutzt aus Sicherheitsgründen eine SSL-/TLS-Verschlüsselung. Eine verschlüsselte
+    Verbindung erkennen Sie an „https://" in der Adresszeile Ihres Browsers.
+  </p>
+
+  <h2>5. Kontaktformular</h2>
+  <p>
+    Wenn Sie uns über das Kontaktformular eine Anfrage senden, verarbeiten wir die von Ihnen
+    angegebenen Daten: <strong>Vorname, Nachname, E-Mail-Adresse, ggf. Telefonnummer, das gewählte
+    Thema sowie Ihre Nachricht.</strong>
+  </p>
+  <p>
+    <strong>Zweck:</strong> Bearbeitung und Beantwortung Ihrer Anfrage sowie die Zuordnung zum
+    zuständigen Gesellschafter.<br />
+    <strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO (Anbahnung/Durchführung
+    vorvertraglicher Maßnahmen) bzw. Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der
+    Bearbeitung von Anfragen).<br />
+    <strong>Speicherdauer:</strong> Wir speichern die Daten, bis Ihre Anfrage abschließend
+    bearbeitet ist, und löschen sie anschließend, sofern keine gesetzlichen Aufbewahrungspflichten
+    entgegenstehen.
+  </p>
+
+  <h3>Einsatz von Form.taxi (Auftragsverarbeiter)</h3>
+  <p>
+    Für den technischen Versand des Kontaktformulars nutzen wir den Dienst <strong>Form.taxi</strong>.
+    Die im Formular eingegebenen Daten werden über dessen Server verarbeitet und uns per E-Mail
+    zugestellt. Der Anbieter verarbeitet die Daten in unserem Auftrag; hierzu besteht ein
+    Vertrag zur Auftragsverarbeitung (Art. 28 DSGVO). Die Verarbeitung erfolgt auf Servern in
+    der Europäischen Union. Zur Abwehr von Spam wird u. a. die Gültigkeit der angegebenen
+    E-Mail-Adresse technisch geprüft.
+  </p>
+  <p>
+    Anbieter des Dienstes ist die <strong>Form Dienstleistungen GmbH</strong>, Nachtalbenweg 61,
+    13088 Berlin, Deutschland. Mit dem Anbieter besteht ein Vertrag zur Auftragsverarbeitung
+    nach Art. 28 DSGVO.
+  </p>
+
+  <h2>6. Kontaktaufnahme per E-Mail oder Telefon</h2>
+  <p>
+    Wenn Sie uns per E-Mail oder Telefon kontaktieren, verarbeiten wir Ihre Angaben zur
+    Bearbeitung Ihres Anliegens. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b bzw. lit. f DSGVO.
+  </p>
+
+  <h2>7. Weitergabe von Daten</h2>
+  <p>
+    Eine Weitergabe Ihrer Daten erfolgt nur, soweit dies zur Bearbeitung Ihrer Anfrage
+    erforderlich ist (insbesondere an den für Sie zuständigen Gesellschafter als eigenständiges
+    Einzelunternehmen), an eingesetzte Auftragsverarbeiter (siehe oben) oder wenn wir gesetzlich
+    dazu verpflichtet sind. Ein Verkauf Ihrer Daten findet nicht statt.
+  </p>
+
+  <h2>8. Ihre Rechte</h2>
+  <p>Ihnen stehen nach der DSGVO folgende Rechte zu:</p>
+  <ul>
+    <li>Auskunft über die zu Ihnen gespeicherten Daten (Art. 15 DSGVO)</li>
+    <li>Berichtigung unrichtiger Daten (Art. 16 DSGVO)</li>
+    <li>Löschung (Art. 17 DSGVO)</li>
+    <li>Einschränkung der Verarbeitung (Art. 18 DSGVO)</li>
+    <li>Datenübertragbarkeit (Art. 20 DSGVO)</li>
+    <li>Widerspruch gegen die Verarbeitung (Art. 21 DSGVO)</li>
+    <li>Widerruf einer erteilten Einwilligung mit Wirkung für die Zukunft (Art. 7 Abs. 3 DSGVO)</li>
+  </ul>
+  <p>Zur Ausübung Ihrer Rechte genügt eine formlose Nachricht an die oben genannten Kontaktdaten.</p>
+
+  <h2>9. Beschwerderecht bei der Aufsichtsbehörde</h2>
+  <p>
+    Sie haben das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren. Für uns
+    zuständig ist:
+  </p>
+  <address>
+    Bayerisches Landesamt für Datenschutzaufsicht (BayLDA)<br />
+    Promenade 18, 91522 Ansbach<br />
+    <a href="https://www.lda.bayern.de" target="_blank" rel="noopener">www.lda.bayern.de</a>
+  </address>
+
+  <h2>10. Aktualität und Änderung</h2>
+  <p>
+    Diese Datenschutzerklärung wird bei Bedarf an geänderte Rechtslage oder Änderungen unserer
+    Angebote angepasst. Es gilt die jeweils aktuelle, hier veröffentlichte Fassung.
+  </p>
+
+  <hr />
+  <p class="muted">
+    Hinweis: Diese Datenschutzerklärung wurde nach bestem Wissen erstellt, ersetzt jedoch keine
+    Rechtsberatung. Bitte prüfen Sie insbesondere die gold markierten Punkte (Hosting-Anbieter,
+    Form.taxi-Anbieterangaben/AVV, Aufbewahrungsfristen) vor Veröffentlichung.
+  </p>
+
+  <a class="back-link" href="index.html">&larr; Zurück zur Startseite</a>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <img src="images/logo-for-dark-bg-hires.png" alt="inVestia Home" />
+    <ul class="footer-links">
+      <li><a href="impressum.html">Impressum</a></li>
+      <li><a href="datenschutz.html">Datenschutz</a></li>
+      <li><a href="index.html#">AGB</a></li>
+      <li><a href="index.html#">Cookie-Einstellungen</a></li>
+    </ul>
+    <span class="footer-copy">&copy; 2025 inVestia Home. Alle Rechte vorbehalten.</span>
+  </div>
+</footer>
+
+</body>
+</html>

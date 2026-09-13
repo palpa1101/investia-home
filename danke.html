@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Danke – inVestia Home</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="favicon-32.png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="icon-180.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --dark:   #1a1814;
+      --gold:   #B08D57;
+      --gold-light: #C9A96E;
+      --cream:  #F8F5F0;
+      --grey:   #6B6560;
+      --light:  #EFEFED;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--dark);
+      background: #fff;
+      line-height: 1.6;
+    }
+
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 5%;
+      height: 72px;
+      background: rgba(26,24,20,.96);
+      backdrop-filter: blur(12px);
+    }
+    .nav-logo img { height: 34px; }
+    .nav-links { display: flex; gap: 2.5rem; list-style: none; }
+    .nav-links a {
+      color: #c8c1b8;
+      text-decoration: none;
+      font-size: .85rem;
+      font-weight: 500;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      transition: color .2s;
+    }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-cta {
+      background: var(--gold);
+      color: #fff !important;
+      padding: .45rem 1.2rem;
+      border-radius: 2px;
+    }
+    .nav-cta:hover { background: var(--gold-light); color: #fff !important; }
+
+    .thanks {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 120px 5% 90px;
+      background: var(--cream);
+    }
+    .thanks .label {
+      display: block;
+      font-size: .72rem;
+      font-weight: 600;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1rem;
+    }
+    .thanks h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.2rem, 5vw, 3.4rem);
+      font-weight: 500;
+      line-height: 1.15;
+      margin-bottom: 1.2rem;
+    }
+    .thanks p {
+      font-size: 1.05rem;
+      font-weight: 300;
+      color: var(--grey);
+      max-width: 540px;
+      margin: 0 auto 2.2rem;
+    }
+    .thanks .icon {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      border: 2px solid var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1.8rem;
+    }
+    .thanks .icon svg { width: 34px; height: 34px; stroke: var(--gold); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .btn-primary {
+      display: inline-block;
+      background: var(--gold);
+      color: #fff;
+      padding: .9rem 2rem;
+      border-radius: 2px;
+      text-decoration: none;
+      font-size: .9rem;
+      font-weight: 600;
+      letter-spacing: .04em;
+      transition: background .2s;
+    }
+    .btn-primary:hover { background: var(--gold-light); }
+
+    footer {
+      background: var(--dark);
+      color: #9d9490;
+      padding: 3rem 5%;
+    }
+    .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+    footer img { height: 28px; opacity: .9; }
+    .footer-links { display: flex; gap: 2rem; list-style: none; flex-wrap: wrap; }
+    .footer-links a { color: #9d9490; text-decoration: none; font-size: .8rem; transition: color .2s; }
+    .footer-links a:hover { color: var(--gold); }
+    .footer-copy { font-size: .8rem; }
+
+    @media (max-width: 600px) {
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a class="nav-logo" href="index.html#top"><img src="images/logo-for-dark-bg-hires.png" alt="inVestia Home" /></a>
+  <ul class="nav-links">
+    <li><a href="index.html#leistungen">Leistungen</a></li>
+    <li><a href="index.html#ueber-uns">Über uns</a></li>
+    <li><a href="index.html#team">Team</a></li>
+    <li><a href="index.html#prozess">Ablauf</a></li>
+    <li><a href="index.html#kontakt" class="nav-cta">Beratung anfragen</a></li>
+  </ul>
+</nav>
+
+<main class="thanks">
+  <div class="icon">
+    <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12" /></svg>
+  </div>
+  <span class="label">Nachricht gesendet</span>
+  <h1>Vielen Dank für<br />Ihre Anfrage.</h1>
+  <p>
+    Wir haben Ihre Nachricht erhalten und melden uns innerhalb von 24 Stunden bei Ihnen.
+    Bei dringenden Anliegen erreichen Sie uns telefonisch unter +49 (0) 911 740 890.
+  </p>
+  <a class="btn-primary" href="index.html">Zurück zur Startseite</a>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <img src="images/logo-for-dark-bg-hires.png" alt="inVestia Home" />
+    <ul class="footer-links">
+      <li><a href="impressum.html">Impressum</a></li>
+      <li><a href="datenschutz.html">Datenschutz</a></li>
+      <li><a href="index.html#">AGB</a></li>
+      <li><a href="index.html#">Cookie-Einstellungen</a></li>
+    </ul>
+    <span class="footer-copy">&copy; 2025 inVestia Home. Alle Rechte vorbehalten.</span>
+  </div>
+</footer>
+
+</body>
+</html>
