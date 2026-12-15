@@ -324,10 +324,9 @@
     <ul class="footer-links">
       <li><a href="impressum.html">Impressum</a></li>
       <li><a href="datenschutz.html">Datenschutz</a></li>
-      <li><a href="index.html#">AGB</a></li>
-      <li><a href="index.html#">Cookie-Einstellungen</a></li>
     </ul>
-    <span class="footer-copy">&copy; 2025 inVestia Home. Alle Rechte vorbehalten.</span>
+    <span class="footer-copy">&copy; <span class="footer-jahr">2026</span> inVestia Home. Alle Rechte vorbehalten.</span>
+    <script>document.querySelectorAll(".footer-jahr").forEach(function (e) { e.textContent = new Date().getFullYear(); });</script>
   </div>
 </footer>
 
